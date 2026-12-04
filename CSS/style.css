@@ -1,0 +1,194 @@
+h2{
+    color: black;;
+}
+header{
+    background-color: rgb(0, 174, 255);
+    border: 2px solid black; 
+    border-radius: 15px;
+}
+#transformar{
+    background-color: blue;
+    border:  2px solid black;
+    border-radius: 15px;
+    height: 300px;
+}
+#cursos{
+    background-color: rgb(0, 183, 255);
+    border: 2px solid black;
+    border-radius: 15px;
+}
+#porque{
+    background-color: blue;
+    border: 2px solid black;
+    border-radius: 15px;
+}
+#principal{
+    color: white;
+    background-color: rgb(0, 30, 128);
+    border: 2px solid black;
+
+}
+.menu{
+    display: flex;
+    justify-content: center;
+    gap: 300px;
+    background-color: navy;
+    padding: 15px;
+}
+.menu a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+.disponiveis{
+    background-color: aqua;
+}
+.inscricao{
+    border-radius: 15px;
+    border:4px solid rgb(0, 204, 255);
+    margin-left: 850px;
+    margin-top: -850px;
+    margin-right: 30px;
+    margin-bottom: 200px; 
+}
+.cadastro{
+    background-color: aqua;
+}
+.tiposCursos{
+    margin-left: 980px;
+    margin-top: 50px;
+    margin-right: 20px;
+    margin-bottom: 50px;
+    border: 2px solid blue;
+    opacity: 0.7;
+}
+.tabela{
+    margin-top: -350px;
+    width: 800px;
+    height: 200px;
+    color: white;
+    background-color: blue;
+}
+.final{
+    margin-top: 150px;
+    padding-top: 5px;
+    text-align: center;
+    color: white;
+    background-color: navy;
+    height: 80px;
+}
+#mensagem{
+    border: 2px solid blue;
+    margin-top: 180px;
+    margin-bottom: 30px;
+    margin-right: 400px;
+    margin-left: 200px;
+}
+#botaoCadastro{
+    margin-top: 130px;
+    margin-left: 300px;
+    margin-right:800px ;
+    margin-bottom: 50px;
+    border: 4px solid red;
+    width: 200px;
+}
+#curso{
+    margin-top: 50px;
+    border: 2px solid blue;
+}
+#peCadastro{
+    margin-top: -5px;
+    padding-top: 5px;
+    color: white;
+    background-color: navy;
+    text-align: center;
+    height: 80px;
+    font-size: 22px;
+}
+#nome{
+    border:2px solid blue;
+    margin-right: 50px;
+    width: 280px;
+}
+#email{
+    border: 2px solid blue;
+    margin-right: 50px;
+}
+#telefone{
+    border: 2px solid blue;
+}
+#escola{
+    color: white;
+    font-size: 26px;
+    text-align: center;
+}
+#profi{
+    color: white;
+}
+.letreiro{
+    color: aqua;
+    margin-top: -15px;
+    margin-bottom: 10px;
+    padding-top: 5px;
+    padding-bottom: 35px;
+    padding-left: -20px;
+    height: 40px;
+    line-height: 1px;
+}
+#chapeu{
+    margin-left: 50px;
+    margin-right: -5px;
+}
+#estudantes{
+    margin-left: 1400px;
+    margin-bottom: 60px;
+    margin-top: -230px;
+    opacity: 0.9;
+}
+#mudanca{
+    color: white;
+    font-size: 30px;
+}
+#qualidade{
+    color: white;
+}
+#conhecer{
+    margin-left: 170px;
+    margin-top: 80px;
+    border: 2px solid black;
+    width: 160px;
+    height: 25px;
+}
+#escolha{
+    margin-left: 1400px;
+    margin-bottom: 20px;
+    margin-top: -280px;
+}
+#predio{
+    margin-left: 1400px;
+    margin-bottom: 20px;
+    margin-top: -160px;
+}
+#estude{
+    color: white;
+    font-size: 24px;
+}
+.motivo{
+    color: white;
+}
+#melhores{
+    color: white;
+    font-size: 26px;   
+}
+#nomeEscola{
+    margin-top: 20px;
+    line-height: 0%;
+    font-size: 26;
+    text-align: center;
+}
+#cursoDispon{
+    margin-top: 20px;
+    margin-bottom: -380px;
+    border: 2px solid blue;
+    opacity: 0.7;
+}

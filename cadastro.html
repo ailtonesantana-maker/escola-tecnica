@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body class="cadastro">
+    <nav class="menu">
+        <a href="index.html"target="_blank">Início</a>
+        <a href="cursosDisponiveis.html"target="_blank">Cursos Disponiveis</a>
+        <a href="cadastro.html"target="_blank" >Cadastro</a>
+
+    </nav> 
+    <h2>Manifeste seu interesse</h2> 
+    <p>Preencha o formulário e receba mais informações
+       sobre nossos cursos técnicos.</p><br>
+    <form>
+        <input type="text"placeholder="Nome Completo"id="nome" required>  
+        <input type="text" placeholder="Email"id="email" required>
+        <input type="text" placeholder="Telefone"id="telefone" required><br>
+        <label for="curso">Escolha seu curso</label>
+        <select name="curso" id="curso">
+            <option value="desenvolvimento">Desenvolvimento de Sistemas</option>
+            <option value="administração">Administração</option>
+            <option value="redes">Redes de Computadores</option>
+        </select><br>
+        
+        <textarea name="mensagem" id="mensagem" rows="10" cols="50">Mensagem(Opcional)</textarea><br><br>
+        <button type="submit" id="botaoCadastro">Enviar Solicitação</button><br>
+
+    </form>
+    <img  src="imagensET/cadastro.png" class="inscricao" alt="imagem cadastro" height="500" >
+    
+</body>
+<footer id="peCadastro">
+    <p>Faça seu cadastro, escolha e faça seu curso conosco!</p>
+</footer>
+</html>
